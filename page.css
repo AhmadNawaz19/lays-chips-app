@@ -1,0 +1,282 @@
+* {
+  padding: 0%;
+  margin: 0%;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+.navbar {
+  width: 100%;
+  height: 5vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  background-color: goldenrod;
+}
+.navbar .menu {
+  display: flex;
+  gap: 1.5vw;
+  font-weight: bolder;
+  margin-right: 1vw;
+}
+.navbar .menu .Login {
+  font-size: 2vw;
+}
+.navbar .menu .Account {
+  font-size: 2vw;
+}
+.navbar .menu .Login:hover {
+  cursor: pointer;
+  color: white;
+}
+.navbar .menu .Account:hover {
+  cursor: pointer;
+  color: white;
+}
+.navbar .searchinput {
+  width: 40vw;
+  height: 3vw;
+  text-align: center;
+  margin-left: 2vw;
+  border-radius: 0.5vw;
+}
+.navbar i {
+  font-size: 1.5vw;
+}
+.navbar .logo img {
+  height: 5vw;
+}
+
+.parent {
+  height: calc(100% - 5vw);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: rgba(218, 165, 32, 0.504);
+}
+.parent .form {
+  height: 25vw;
+  width: 20vw;
+  margin-left: 70vw;
+  border-radius: 0.5vw;
+  background-color: rgba(255, 255, 255, 0.525);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  position: absolute;
+  animation: form 0.8s linear;
+  display: none;
+}
+@keyframes form {
+  0% {
+    height: 0vw;
+  }
+  100% {
+    height: 25vw;
+  }
+}
+.parent .form h2 {
+  margin-top: 1vw;
+  margin-left: 8vw;
+}
+.parent .form input {
+  margin-top: 2vw;
+  margin-left: 1vw;
+  width: 18vw;
+  text-align: center;
+  height: 2vw;
+  animation: input 1s linear;
+}
+@keyframes input {
+  0% {
+    margin-top: 0vw;
+  }
+  100% {
+    margin-top: 2vw;
+  }
+}
+.parent .form button {
+  padding: 0.5vw;
+  margin: 2vw 2.3vw;
+  width: 15vw;
+  font-weight: bolder;
+}
+.parent .form button:hover {
+  cursor: pointer;
+  background-color: red;
+}
+.parent .AccountForm {
+  height: 25vw;
+  width: 12vw;
+  background-color: rgba(255, 255, 255, 0.525);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  margin-left: 85vw;
+  margin-top: 1vw;
+  animation: Account 0.8s linear;
+  display: none;
+  position: absolute;
+}
+@keyframes Account {
+  0% {
+    height: 0vw;
+  }
+  100% {
+    height: 25vw;
+  }
+}
+.parent .AccountForm .pro {
+  display: flex;
+}
+.parent .AccountForm .profile {
+  height: 3vw;
+  width: 3vw;
+  margin: 1vw 1vw;
+  border: 2px solid black;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.parent .AccountForm .profile i {
+  font-size: 1.3vw;
+  cursor: pointer;
+}
+.parent .AccountForm h4 {
+  margin-top: 1.5vw;
+  text-decoration: underline;
+}
+.parent .AccountForm h4:hover {
+  color: red;
+  cursor: pointer;
+}
+.parent .AccountForm li {
+  margin-left: 3vw;
+  margin-top: 2vw;
+  animation: li 1s linear;
+}
+@keyframes li {
+  0% {
+    margin-top: 0vw;
+  }
+  100% {
+    margin-top: 2vw;
+  }
+}
+.parent .AccountForm ul li:hover {
+  color: red;
+  cursor: pointer;
+}
+.parent .signup {
+  height: 25vw;
+  width: 20vw;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.525);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  position: absolute;
+  margin-left: 75vw;
+  display: none;
+  transition: all 1s linear;
+  animation: signup 1s linear;
+}
+@keyframes signup {
+  0% {
+    transform: translateX(5vw);
+  }
+  100% {
+    transform: translateX(0vw);
+  }
+}
+.parent .signup h4 {
+  margin-top: 1vw;
+  margin-left: 7vw;
+}
+.parent .signup input {
+  margin: 1vw 1vw;
+  height: 2vw;
+  width: 17vw;
+  text-align: center;
+  font-weight: bolder;
+}
+.parent .signup button {
+  padding: 0.5vw;
+  width: 15vw;
+  margin-top: 1vw;
+  margin-left: 2vw;
+}
+.parent .box1, .parent .box5, .parent .box4, .parent .box3, .parent .box2 {
+  position: absolute;
+  height: 25vw;
+  width: 45vw;
+  margin-top: 15vw;
+}
+.parent .box1 img, .parent .box5 img, .parent .box4 img, .parent .box3 img, .parent .box2 img {
+  height: 25vw;
+}
+.parent .box2, .parent .box5, .parent .box4, .parent .box3 {
+  display: none;
+  transition: all 1s linear;
+  animation: box2 1s linear;
+}
+@keyframes box2 {
+  0% {
+    transform: translateX(25vw) scale(0);
+  }
+  100% {
+    transform: translateX(0) scale(1);
+  }
+}
+.parent .box3 {
+  display: none;
+}
+.parent .box4 {
+  display: none;
+}
+.parent .box5 {
+  display: none;
+}
+.parent #icon {
+  margin-left: 45vw;
+  margin-top: 25vw;
+  position: absolute;
+}
+.parent h1 {
+  margin-top: 4vw;
+  font-style: oblique;
+  font-size: 5vw;
+  height: 6vw;
+}
+
+.parent2 {
+  display: flex;
+  justify-content: right;
+}
+.parent2 button {
+  height: 8vw;
+  width: 20vw;
+  margin-top: 18vw;
+  margin-right: 15vw;
+  border-radius: 10px;
+  font-size: 2.5vw;
+  font-weight: bolder;
+  animation: btn 2s linear infinite alternate;
+  background-color: goldenrod;
+  color: white;
+}
+@keyframes btn {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+.parent2 img {
+  height: 35vw;
+  margin-top: 5vw;
+  margin-right: 10vw;
+}/*# sourceMappingURL=page.css.map */
